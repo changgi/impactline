@@ -43,11 +43,12 @@
 "감독과 문서가 없으면 평가는 종이뿐": "Without oversight and records an assessment is paper",
 "고영향": "High impact",
 "고영향 AI 대장을 고영향 판단·영향평가·영향 대상·기본권과 범위·지표와 사용행태·위험 조치·인간 감독·문서와 공개의 여덟 신호로 판정하고, 평가 밖에 있는 시스템을 행 번호로 짚는 정적 페이지입니다. 대장을 저장하거나 어디로 보내지 않습니다.": "A static page that judges a high-impact AI register on eight signals — classification, assessment, affected people, rights and scope, metrics and usage, mitigation, human oversight, and records with disclosure — and points out the system outside the assessment, by row. The register is neither stored nor sent anywhere.",
-"고영향 AI 대장을 그대로 넣으면 시스템마다 여덟 신호 — 고영향 판단, 영향평가, 영향 대상, 기본권과 범위, 지표와 사용행태, 위험 조치, 인간 감독, 문서와 공개 — 를 견주어 평가 없이 배포된 시스템, 취약계층을 세지 않은 평가, 감독자 없는 결정, 문서로 남지 않은 조치를 행 번호로 짚습니다. 고영향인지는 활용 영역이 정하고, 영향평가는 대상과 기본권을 먼저 적어야 나머지가 성립합니다. 대장은 저장되지도 전송되지도 않습니다.": "Paste a high-impact AI register as it is: for each system eight signals — classification, assessment, affected people, rights and scope, metrics and usage, mitigation, human oversight, and records with disclosure — are compared, and systems shipped without an assessment, assessments that never counted vulnerable groups, decisions without an overseer and measures that never became a document are pointed out by row. The field decides whether AI is high-impact, and an assessment stands only once the affected people and rights are written first. The register is neither stored nor sent.",
+"고영향 AI 대장을 그대로 넣으면 시스템마다 여덟 신호 — 고영향 판단, 영향평가, 영향 대상, 기본권과 범위, 지표와 사용행태, 위험 조치, 인간 감독, 문서와 공개 — 를 견주어 평가 없이 배포된 시스템, 취약계층을 세지 않은 평가, 감독자 없는 결정, 문서로 남지 않은 조치를 행 번호로 짚습니다. 고영향인지는 활용 영역이 정하고, 영향평가는 대상과 기본권을 먼저 적어야 나머지가 성립합니다. 개인정보 영향평가(PIA)와는 별개인, 인공지능기본법 제35조의 고영향 AI 영향평가를 봅니다. 대장은 저장되지도 전송되지도 않습니다.": "Paste a high-impact AI register as it is: for each system eight signals — classification, assessment, affected people, rights and scope, metrics and usage, mitigation, human oversight, and records with disclosure — are compared, and systems shipped without an assessment, assessments that never counted vulnerable groups, decisions without an overseer and measures that never became a document are pointed out by row. The field decides whether AI is high-impact, and an assessment stands only once the affected people and rights are written first. The register is neither stored nor sent.",
 "고영향 AI 영향평가 대장": "High-impact AI impact assessment register",
-"고영향 AI 영향평가 판정": "High-impact AI assessment check",
+"고영향 AI 판단·평가 판정": "High-impact AI classification check",
 "고영향 아님": "marked not high-impact",
 "고영향 영역": "high-impact fields",
+"고영향인가": "high-impact",
 "고영향인지 먼저 정한다": "Decide high impact first",
 "기본권·범위": "Rights and scope",
 "기준": "Rules",
@@ -93,7 +94,6 @@
 "여덟 신호 가운데 넷": "Four of the eight signals",
 "영역": "Field",
 "영향 대상": "Affected people",
-"영향평가를 통과했는가": "passed its impact assessment",
 "위험 조치": "Mitigation",
 "이 AI는": "Has this AI",
 "이 대장은 AI가 기본권을 살폈다고 말할 수 있는가": "Can this register say AI examined fundamental rights",
@@ -126,8 +126,8 @@
 "확인 목록": "Checklist"
 };
   var RULES = [];
-  var TITLE_EN = "Impactline — did this AI pass its impact assessment";
-  var META_EN = {"og:locale": "en_US", "og:title": "Did this AI pass its impact assessment", "og:description": "Paste a high-impact AI register and Impactline judges classification, assessment, affected people, rights, metrics, mitigation, oversight and records — with unassessed systems and unowned decisions pointed out by row. The register is never sent.", "twitter:title": "Impactline — did this AI pass its impact assessment", "twitter:description": "A high-impact field marked no, rights left uncounted, decisions without an overseer, measures without a document — by system.", "description": "Judge a high-impact AI register on classification, assessment, affected people, rights and scope, metrics and usage, mitigation, human oversight and records, and see which system sits outside the assessment, by row. The register never leaves the browser."};
+  var TITLE_EN = "Impactline — is this AI high-impact";
+  var META_EN = {"og:locale": "en_US", "og:title": "Is this AI high-impact", "og:description": "Paste a high-impact AI register and Impactline judges classification, assessment, affected people, rights, metrics, mitigation, oversight and records — with unassessed systems and unowned decisions pointed out by row. The register is never sent.", "twitter:title": "Impactline — is this AI high-impact", "twitter:description": "A high-impact field marked no, rights left uncounted, decisions without an overseer, measures without a document — by system.", "description": "Judge a high-impact AI register on classification, assessment, affected people, rights and scope, metrics and usage, mitigation, human oversight and records, and see which system sits outside the assessment, by row. The register never leaves the browser."};
   var SITE_CSS = "";
 
   var KO = /[\uac00-\ud7af]/;

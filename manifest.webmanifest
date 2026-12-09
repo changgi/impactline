@@ -1,0 +1,22 @@
+{
+  "name": "impactline",
+  "short_name": "Impactline",
+  "description": "고영향 AI 대장에서 고영향 판단·영향평가·대상·기본권·지표·조치·감독·문서를 여덟 신호로 판정합니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f1e7",
+  "theme_color": "#1e3f45",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

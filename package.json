@@ -1,0 +1,13 @@
+{
+  "name": "impactline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Impactline — 고영향 AI 대장에서 고영향 판단·영향평가·대상·기본권·지표·조치·감독·문서를 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/impactline.test.js",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  }
+}
